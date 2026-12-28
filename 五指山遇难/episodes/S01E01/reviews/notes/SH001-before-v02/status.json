@@ -1,0 +1,30 @@
+{
+  "episode": "S01E01",
+  "stages": {
+    "story": [
+      "c52ae2e0c42360794849f81d2c62a6df1c20d6c4b0ebad9c0d6e45eb5554b7ae",
+      "通过"
+    ],
+    "design": [
+      "215ee9b2e388322ff587d76e6600fc2139e533f595962567e8c3ab6f094e9660",
+      "通过"
+    ],
+    "shots": [
+      "64539e9f8a1be4e3eac4d6cd259160371b7e2c75b62c1679a729848d212f521e",
+      "通过"
+    ],
+    "assets": [
+      "",
+      "缺失或无效 HERO_SH001_A_v01.png"
+    ],
+    "clips": [
+      "",
+      "等待前置资料"
+    ],
+    "final": [
+      "",
+      "等待前置资料"
+    ]
+  },
+  "next_stage": "assets"
+}

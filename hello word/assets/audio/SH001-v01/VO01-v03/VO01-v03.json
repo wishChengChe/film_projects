@@ -1,0 +1,31 @@
+{
+  "time": "2026-12-26T19:57:35.000642+08:00",
+  "episode": "S01E01",
+  "shared_with": [
+    "S01E02"
+  ],
+  "shot": "SH001",
+  "version": "VO01-v03-turbo",
+  "canvas_id": "e6f086d0-c7c7-4a5c-95c5-9edfe79a4e2e",
+  "node_id": "node_qpmy2nfdz2",
+  "draft_version": 16,
+  "model": "minimax_speech_2.8_turbo",
+  "prompt": "风来了。",
+  "count": 1,
+  "quote_max_credits": 1,
+  "approved_ceiling": 1,
+  "submit_id": "d6596824-8659-4efe-bd53-64ff3d3ecd42",
+  "status": "succeeded",
+  "actual_credits": null,
+  "voice": "慵懒男声",
+  "voice_id": "7595865041291711018",
+  "resource_id": "f0b6deef-8849-4527-8bb7-e5333a7288d4",
+  "settlement": "待核实",
+  "path": "assets/audio/SH001-v01/VO01-v03/VO01-original-v03.mp3",
+  "wav": "VO01-v03.wav",
+  "sha256_original": "b37a5eae9728f374a1c96576ccd019148a1dac888f9338e6ad3e80a43d63fd50",
+  "duration": 1,
+  "review": "待创作者试听",
+  "edit": "截取 0.110–1.110 秒，48 kHz，+6 dB，无变速",
+  "comparison": "VO01-compare-v02-v03.wav · V2 降 4.9 dB 后留 0.65 秒，再 V3"
+}

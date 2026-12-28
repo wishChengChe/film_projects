@@ -1,0 +1,17 @@
+[
+  {
+    "file": "WIND01-v01.wav",
+    "start": 1.5,
+    "db": 3
+  },
+  {
+    "file": "VO01-v02.wav",
+    "start": 3.5,
+    "db": -5
+  },
+  {
+    "file": "MUS01-v01.wav",
+    "start": 4.5,
+    "db": -9
+  }
+]

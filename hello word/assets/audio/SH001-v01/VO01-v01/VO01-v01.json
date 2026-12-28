@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-25T18:09:29.525433+08:00",
+  "episode": "S01E01",
+  "shared_with": [
+    "S01E02"
+  ],
+  "shot": "SH001",
+  "version": "VO01-v01",
+  "canvas_id": "e6f086d0-c7c7-4a5c-95c5-9edfe79a4e2e",
+  "node_id": "node_7f4rtec5yg",
+  "draft_version": 10,
+  "model": "legacy_tts",
+  "voice": "阳光少年",
+  "voice_id": "7382845921647661595",
+  "prompt": "风来了。",
+  "count": 1,
+  "quote_max_credits": 1,
+  "approved_ceiling": 1,
+  "submit_id": "119f150a-ef1e-4b4b-ae86-f4a75d8450c1",
+  "status": "succeeded",
+  "actual_credits": null,
+  "resource_id": "47b0a24e-32b3-4202-9d87-e62abe1dbbe8",
+  "settlement": "待核实",
+  "path": "assets/audio/SH001-v01/VO01-v01/VO01-original-v01.mp3",
+  "wav": "VO01-v01.wav",
+  "sha256_original": "91c58fe90a603b5bd5e600aff483676b28faf93c5d974dfc4ad76a6b601d4e1a",
+  "duration": 1,
+  "review": "待创作者试听",
+  "edit": "仅裁尾静音，48 kHz"
+}

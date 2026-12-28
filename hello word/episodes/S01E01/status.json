@@ -1,0 +1,30 @@
+{
+  "episode": "S01E01",
+  "stages": {
+    "story": [
+      "8da974e4b69f6cc9ad50b581bbfa0686011c6bcdfa914b543d62e4781b030bf4",
+      "通过"
+    ],
+    "design": [
+      "05e49bd00b3d9ba9dfa1d9afc72a61cd4d9a9c17976d39702f32d170431e4a0e",
+      "通过"
+    ],
+    "shots": [
+      "471430f38a0f4a7d290e70ab3bcbd295d3454c048c094c860e0d257a0e34b474",
+      "通过"
+    ],
+    "assets": [
+      "3817bf24aac4351dead569a1413d574f71e7ae824457924e9aa095d4b4d51357",
+      "通过"
+    ],
+    "clips": [
+      "",
+      "缺失或无效 SH001.mp4"
+    ],
+    "final": [
+      "",
+      "等待前置资料"
+    ]
+  },
+  "next_stage": "clips"
+}

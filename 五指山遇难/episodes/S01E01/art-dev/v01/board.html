@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>五指山遇难 · 构图设计板</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#11191b;color:#ede9dd;font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}main{max-width:1130px;margin:auto;padding:4vw}header,nav,footer,.line{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}header{border-bottom:1px solid #5d645f;padding-bottom:12px}small,footer,.muted{color:#bccac9}h1{font:normal clamp(28px,4vw,48px) "Songti SC",serif;margin:.8em 0 .4em}p{margin:6px 0 18px}nav{justify-content:start;margin:24px 0 12px}button{background:none;border:1px solid #647274;color:inherit;padding:9px 14px;cursor:pointer;font-size:15px;border-radius:3px}button[aria-pressed=true]{background:#e5ba72;border-color:#e5ba72;color:#161a1c}button:focus-visible{outline:3px solid white}label{margin-left:auto}svg{display:block;width:100%;height:auto}#frame{border:1px solid #677575}.line{padding:12px 0;color:#e5ba72}#keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:24px 0}i{display:block;height:12px;background:var(--c);margin-bottom:5px}footer{border-top:1px solid #5d645f;padding-top:12px;font-size:14px}.off{display:none}svg text{font:22px sans-serif;fill:#fff6df;paint-order:stroke;stroke:#152123;stroke-width:6;stroke-linejoin:round}
+</style>
+<main><header><b>五指山遇难　/　S01E01</b><small>原创美术提案 01　·　构图比例示意</small></header>
+<h1>同一道沟，怎样变成掌纹？</h1>
+<p class="muted">切换三个时刻，观察大圣、金纹分岔和天门的相对位置。图中人物为尺寸标记，第三幅只演示地面翻起方向。</p>
+<nav><button aria-pressed="true">01　起幅</button><button aria-pressed="false">02　退远</button><button aria-pressed="false">03　翻掌</button><label><input type="checkbox" checked> 构图标注</label></nav>
+<div id="frame"><svg viewBox="0 0 1280 720" role="img" aria-label="原野、人物比例、分岔与天门的构图关系示意">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#344c5c"/><stop offset=".56" stop-color="#9aaeb4"/><stop offset="1" stop-color="#e8e3d6"/></linearGradient>
+<linearGradient id="land" x2=".2" y2="1"><stop stop-color="#987955"/><stop offset=".37" stop-color="#634832"/><stop offset="1" stop-color="#34271f"/></linearGradient>
+<g id="person" stroke-linecap="round">
+<path d="M-6 -98Q-47 -138 -72 -116 M0 -98Q-29 -132 -45 -123" fill="none" stroke="#241d19" stroke-width="2"/>
+<path d="M-14 -2L-8 -42M14 -2L7 -42" stroke="#211d1b" stroke-width="10"/>
+<path d="M-21 -74L-10 -54L-16 -29H16L10 -54L21 -74L0 -80Z" fill="#473126" stroke="#e5ba72" stroke-width="2"/>
+<path d="M-14 -76L-19 -47M14 -76L27 -64L43 -72" stroke="#32231e" stroke-width="7" fill="none"/>
+<path d="M-62 -43L62 -51" stroke="#131818" stroke-width="4"/><path d="M-62 -43L-53 -43.6M53 -50.4L62 -51" stroke="#e5ba72" stroke-width="4"/>
+<path d="M-10 -80L-20 -44L-4 -52L4 -79Z" fill="#702d28"/>
+<circle cy="-90" r="10" fill="#281f19" stroke="#e5ba72" stroke-width="1.7"/>
+</g>
+<g id="mark"><path d="M-450 670Q-290 200 0 0Q160 -88 620 -90" fill="none" stroke="#362a22" stroke-width="24"/>
+<path d="M-450 670Q-290 200 0 0Q160 -88 620 -90M0 0Q-6 -28 -48 -40" fill="none" stroke="#ac713b" stroke-width="10"/>
+<path d="M0 0Q-6 -28 -48 -40" fill="none" stroke="#efbe69" stroke-width="3"/></g>
+</defs>
+<rect width="1280" height="720" fill="url(#sky)"/>
+<path fill="#dbe1db" opacity=".4" d="M0 320Q165 224 315 297T602 290T1000 271T1310 285V520H0Z"/>
+<g id="gate"><path fill="#616e71" d="M930 0H997V525H930ZM1170 0H1330V566H1170Z"/><path fill="#b8b7a8" d="M930 0H942V525H930ZM1170 0H1191V566H1170Z"/></g>
+<path fill="#c5ceca" d="M0 376Q260 280 480 367T870 352T1280 340V720H0Z"/>
+<g id="plain"><path fill="url(#land)" d="M0 344Q370 310 670 350T1280 358V720H0Z"/><use id="fork" href="#mark"/></g>
+<clipPath id="boundary"><path d="M703 0H924L1018 720H585Z"/></clipPath><g id="wall" class="off" clip-path="url(#boundary)"><path fill="url(#land)" d="M703 0H924L1018 720H585Z"/><use href="#mark" transform="translate(764 341) rotate(-72) scale(.78)"/></g>
+<use href="#person" id="hero"/>
+<g id="guide"><path stroke="#fff" stroke-dasharray="6 8" opacity=".55" d="M427 0V720M853 0V720M0 240H1280M0 480H1280"/>
+<path id="rule" fill="none" stroke="#fff4d9" stroke-width="2"/><text id="size"></text><text x="941" y="51">天门竖直</text><text id="branch"></text></g>
+</svg></div>
+<section aria-live="polite"><div class="line"><b id="title"></b><span id="metric"></span></div><p id="note"></p></section>
+<div id="keys"></div>
+<footer><span>16∶9　/　1280 × 720 布局网格</span><span>画面坐标仅供设计讨论，未生成或验证媒体。</span></footer></main>
+<script>
+const el=id=>document.getElementById(id), buttons=[...document.querySelectorAll('button')];
+const data=[
+[427,642,480,'SH001　0–1 秒','人物占高约 2/3','先看大圣的肩与横棒。短岔触到左靴，金光只落在腿甲下缘。佛指、掌缘和巨影全藏在画外。'],
+[427,407,72,'SH001　4–5 秒','人物占高约 1/10','退远后长岔把视线引向画右。门柱仍然顶出画框，柱脚没入云中。遮掉标注检查双翎和横棒能否辨认。'],
+[521,359,122,'SH005　翻腕瞬间','地面转动，门柱不转','短岔随地面升起，长岔伸向上方。人物离开原来的支点。此处只画出局部翻起面，手形与实际透视须另验。']];
+function draw(i){
+const [x,y,h,title,metric,note]=data[i],s=h/100;
+buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+el('plain').classList.toggle('off',i===2);el('wall').classList.toggle('off',i!==2);
+el('hero').setAttribute('transform','translate('+x+' '+y+') scale('+s+')');
+const k=i===0?1.65:.72;
+el('fork').setAttribute('transform','translate('+(x+14*s+48*k)+' '+(y+40*k)+') scale('+k+')');
+let left=x-85*s;
+el('rule').setAttribute('d','M'+left+' '+y+'h10v-'+h+'h-10');
+for(const [id,u,v,t] of [['size',left+18,y-h/2,h+' px'],['branch',[660,525,805][i],[652,483,340][i],'短岔']]){
+let a=el(id);a.setAttribute('x',u);a.setAttribute('y',v);a.textContent=t}
+el('title').textContent=title;el('metric').textContent=metric;el('note').textContent=note}
+buttons.forEach((b,i)=>b.onclick=()=>draw(i));document.querySelector('input').onchange=e=>el('guide').classList.toggle('off',!e.target.checked);
+for(const [n,c] of [['旧金甲','E5BA72'],['绛红衬布','702D28'],['哑光地面','503C2B'],['沟底光','AC713B'],['云影','607782'],['远光','E8E3D6']]){let d=document.createElement('div');d.innerHTML='<i style="--c:#'+c+'"></i>'+n+' <small>#'+c+'</small>';el('keys').append(d)}draw(0)
+</script></html>
